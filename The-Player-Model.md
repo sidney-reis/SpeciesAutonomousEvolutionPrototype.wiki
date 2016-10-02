@@ -1,1 +1,1 @@
-*TODO*
+![project_model_diagram](https://writelatex.s3.amazonaws.com/snbwyqfznzwq/uploads/149/7156382/1.png)*TODO*
