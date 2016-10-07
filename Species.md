@@ -5,12 +5,12 @@ There is four initial species which the player will be able to select in the beg
 
 ## Evolution
 The mutable attributes are:
-(*) Size *
-(*) Perception
-(*) Attack power *
-(*) Defense power *
-(*) Movement *
-(*) Personality (Aggressive / Social)
-(*) Status (Stavation and Tiredness)
+* Size *
+* Perception
+* Attack power *
+* Defense power *
+* Movement *
+* Personality (Aggressive / Social)
+* Status (Stavation and Tiredness)
 
 The attributes with * will also have the variations visible to the player.
