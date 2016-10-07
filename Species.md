@@ -1,10 +1,16 @@
 Here you will find information and design of the species found in the prototype.
 
-## Attributes
-*TODO*
+## Base models
+There is four initial species which the player will be able to select in the begining of the game. The other three species will be the NPC species.
 
-## Basic 
-*TODO*
+## Evolution
+The mutable attributes are:
+(*) Size *
+(*) Perception
+(*) Attack power *
+(*) Defense power *
+(*) Movement *
+(*) Personality (Aggressive / Social)
+(*) Status (Stavation and Tiredness)
 
-## Evolutions
-*TODO*
+The attributes with * will also have the variations visible to the player.
