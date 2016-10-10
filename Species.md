@@ -10,6 +10,7 @@ The mutable attributes are:
 * Attack power *
 * Defense power *
 * Movement *
+  - You can also think about random or deterministic walk
 * Personality (Aggressive / Social)
 * Status (Stavation and Tiredness)
 
