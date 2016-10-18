@@ -1,3 +1,11 @@
 ## Character Control
 
-*TODO*
+### Species selection
+At the begining of the game, you will be prompted to select one of 4 species. This will be the characters you will be controlling in the game.
+
+![species sellector](https://s15.postimg.org/l8fls3sft/select.png)
+
+### Moving
+Use the W, A, S, D keys to move your character around the world.
+
+![](https://media.giphy.com/media/cLcxtL1z8t8oo/giphy.gif)
