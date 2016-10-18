@@ -8,4 +8,4 @@ At the begining of the game, you will be prompted to select one of 4 species. Th
 ### Moving
 Use the W, A, S, D keys to move your character around the world.
 
-![](http://s000.tinyupload.com/download.php?file_id=03909657178635115676&t=0390965717863511567614805)
+![](https://media.giphy.com/media/l4pMaxOqKkMWjxIe4/source.gif)
