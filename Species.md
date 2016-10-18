@@ -17,5 +17,5 @@ The mutable attributes are:
 The attributes with * will also have the variations visible to the player.
 
 ## Species
-Species 1 (name not final)
+### Species 1 (name not final)
 ![species 1](http://i.imgur.com/gGRxV08.jpg)
